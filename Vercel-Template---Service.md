@@ -1,6 +1,6 @@
-# Vercel Template - Service
+# Crear un servicio nuevo
 
-Esto es un repo especial, ya que tiene configurado lo básico para poder crear otro repo para usar Vercel.
+Para eso vamos a extender de este asi esta todo configurado bien.
 
 ## 💾 ¿Cómo crear otro Repo?
 
