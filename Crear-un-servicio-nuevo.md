@@ -1,6 +1,6 @@
-# Crear un servicio nuevo
+# ¿Qué es un Servicio?
 
-Para eso vamos a extender de este asi esta todo configurado bien.
+Vamos a decir que un servicio es un conjunto de APIs que tienen algo en común, y las vamos a separar para tener un mejor manejo del código y no pisarnos. Y si esto llega a crecer nos organizamos desde el vamos.
 
 ## 💾 ¿Cómo crear otro Repo?
 
