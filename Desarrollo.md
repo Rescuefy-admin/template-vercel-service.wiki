@@ -48,6 +48,7 @@ More Info: https://vercel.com/docs/configuration
 
 ## Desarrollo en Local
 
-* Ejecutar `npm i`
-* Ejecutar `npm run start`
+* Instalar dependencias: `npm i`
+* Logear el proyecto en Vercel: `npm run vercel-login`. Luego ingresar el user y password de esta cuenta.
+* Levantar ambiente local: `npm run start`
 * En la terminar da la URL para pegarle a las APIs
